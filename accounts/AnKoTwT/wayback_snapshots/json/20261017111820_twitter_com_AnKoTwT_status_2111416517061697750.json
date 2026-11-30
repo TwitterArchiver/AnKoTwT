@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111416495788134400",
+        "3_2111416496044003328",
+        "3_2111416495792328704"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2111416517061697750",
+    "created_at": "2026-10-17T11:18:20.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T12:18:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2111416517061697750"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/EzR7BU0Mfr",
+          "end": 36,
+          "expanded_url": "https://x.com/AnKoTwT/status/2111416517061697750/photo/1",
+          "media_key": "3_2111416495788134400",
+          "start": 13,
+          "url": "https://t.co/EzR7BU0Mfr"
+        },
+        {
+          "display_url": "pic.x.com/EzR7BU0Mfr",
+          "end": 36,
+          "expanded_url": "https://x.com/AnKoTwT/status/2111416517061697750/photo/1",
+          "media_key": "3_2111416496044003328",
+          "start": 13,
+          "url": "https://t.co/EzR7BU0Mfr"
+        },
+        {
+          "display_url": "pic.x.com/EzR7BU0Mfr",
+          "end": 36,
+          "expanded_url": "https://x.com/AnKoTwT/status/2111416517061697750/photo/1",
+          "media_key": "3_2111416495792328704",
+          "start": 13,
+          "url": "https://t.co/EzR7BU0Mfr"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111416517061697750",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2111416495788134400"
+      },
+      {
+        "media_key": "3_2111416496044003328"
+      },
+      {
+        "media_key": "3_2111416495792328704"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "mentionedUsers",
+    "text": "_:(´□`」 ∠):_ https://t.co/EzR7BU0Mfr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1332,
+        "media_key": "3_2111416495788134400",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1CHbxaEAAYpnI.jpg",
+        "width": 999
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111416496044003328",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1CHcuaUAAULPh.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2111416495792328704",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU1CHbyaEAAWBPz.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111416495788134400",
+            "3_2111416496044003328",
+            "3_2111416495792328704"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2111416517061697750",
+        "created_at": "2026-10-17T11:18:20.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T12:18:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111416517061697750"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EzR7BU0Mfr",
+              "end": 36,
+              "expanded_url": "https://x.com/AnKoTwT/status/2111416517061697750/photo/1",
+              "media_key": "3_2111416495788134400",
+              "start": 13,
+              "url": "https://t.co/EzR7BU0Mfr"
+            },
+            {
+              "display_url": "pic.x.com/EzR7BU0Mfr",
+              "end": 36,
+              "expanded_url": "https://x.com/AnKoTwT/status/2111416517061697750/photo/1",
+              "media_key": "3_2111416496044003328",
+              "start": 13,
+              "url": "https://t.co/EzR7BU0Mfr"
+            },
+            {
+              "display_url": "pic.x.com/EzR7BU0Mfr",
+              "end": 36,
+              "expanded_url": "https://x.com/AnKoTwT/status/2111416517061697750/photo/1",
+              "media_key": "3_2111416495792328704",
+              "start": 13,
+              "url": "https://t.co/EzR7BU0Mfr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111416517061697750",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2111416495788134400"
+          },
+          {
+            "media_key": "3_2111416496044003328"
+          },
+          {
+            "media_key": "3_2111416495792328704"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "_:(´□`」 ∠):_ https://t.co/EzR7BU0Mfr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 ISFJ",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/1515820737",
+                "end": 23,
+                "expanded_url": "http://space.bilibili.com/1515820737",
+                "start": 0,
+                "url": "https://t.co/LRQvNy6qlD"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2111416517061697750",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6783,
+          "following_count": 169,
+          "like_count": 8659,
+          "listed_count": 20,
+          "media_count": 553,
+          "tweet_count": 3536
+        },
+        "url": "https://t.co/LRQvNy6qlD",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

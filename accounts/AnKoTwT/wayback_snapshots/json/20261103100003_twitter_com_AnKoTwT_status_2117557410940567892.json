@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2116943307863687582",
+    "created_at": "2026-11-03T10:00:03.000Z",
+    "display_text_range": [
+      17,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T11:00:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117557410940567892"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1663809661085290497",
+          "start": 0,
+          "username": "luotianyi712712"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117557410940567892",
+    "in_reply_to_user_id": "1663809661085290497",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117383011285221726",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@luotianyi712712 这种弹幕也好好笑www"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2116943307863687582",
+        "created_at": "2026-11-03T10:00:03.000Z",
+        "display_text_range": [
+          17,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T11:00:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117557410940567892"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1663809661085290497",
+              "start": 0,
+              "username": "luotianyi712712"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117557410940567892",
+        "in_reply_to_user_id": "1663809661085290497",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117383011285221726",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@luotianyi712712 这种弹幕也好好笑www"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1663809661085290497",
+        "conversation_id": "2116943307863687582",
+        "created_at": "2026-11-02T22:27:03.000Z",
+        "display_text_range": [
+          9,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T23:27:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117383011285221726"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1934978221470277632",
+              "start": 0,
+              "username": "AnKoTwT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117383011285221726",
+        "in_reply_to_user_id": "1934978221470277632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 8,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116943307863687582",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnKoTwT 为什么我直播的时候，全是看你这技术你也不用播了，我准备点外卖了，你收拾收拾准备抢单吧🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵🛵这种弹幕"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2117557410940567892",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7350,
+          "following_count": 173,
+          "like_count": 9220,
+          "listed_count": 22,
+          "media_count": 582,
+          "tweet_count": 3668
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-05-31T07:28:39.000Z",
+        "description": "。",
+        "id": "1663809661085290497",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117383011285221726",
+        "name": "笛",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1663809661085290497/1715285954",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112789690260783104/WAmQtsyQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 59,
+          "like_count": 264,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 14
+        },
+        "url": "",
+        "username": "luotianyi712712",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

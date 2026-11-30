@@ -1,0 +1,324 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121656974374821889"
+      ],
+      "media_source_tweet_id": [
+        "2121657000341954588"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2121927711576994252",
+    "created_at": "2026-11-15T11:26:04.000Z",
+    "display_text_range": [
+      0,
+      44
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T12:26:04.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121927711576994252"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1994385871559335936",
+          "start": 3,
+          "username": "gilililibo99902"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aql6FoIg18",
+          "end": 44,
+          "expanded_url": "https://x.com/gilililibo99902/status/2121657000341954588/video/1",
+          "media_key": "13_2121656974374821889",
+          "start": 21,
+          "url": "https://t.co/aql6FoIg18"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121927711576994252",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "13_2121656974374821889"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 4,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1023
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121657000341954588",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @gilililibo99902: https://t.co/aql6FoIg18"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 20922,
+        "height": 1280,
+        "media_key": "13_2121656974374821889",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121656974374821889/img/1zGuBilJcB0Gaft7.jpg",
+        "public_metrics": {
+          "view_count": 47899
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121656974374821889/vid/avc1/320x568/FmlsDOfVfeGeDLc0.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121656974374821889/vid/avc1/480x852/XBBTfmPSp4hMJ07M.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121656974374821889/vid/avc1/720x1280/Y-XU13MClnwgccLz.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121656974374821889/pl/OF-yN5kBUN2KjOXN.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121656974374821889"
+          ],
+          "media_source_tweet_id": [
+            "2121657000341954588"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2121927711576994252",
+        "created_at": "2026-11-15T11:26:04.000Z",
+        "display_text_range": [
+          0,
+          44
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T12:26:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121927711576994252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1994385871559335936",
+              "start": 3,
+              "username": "gilililibo99902"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aql6FoIg18",
+              "end": 44,
+              "expanded_url": "https://x.com/gilililibo99902/status/2121657000341954588/video/1",
+              "media_key": "13_2121656974374821889",
+              "start": 21,
+              "url": "https://t.co/aql6FoIg18"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121927711576994252",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121656974374821889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1023
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121657000341954588",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @gilililibo99902: https://t.co/aql6FoIg18"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121656974374821889"
+          ]
+        },
+        "author_id": "1994385871559335936",
+        "conversation_id": "2121657000341954588",
+        "created_at": "2026-11-14T17:30:22.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-14T18:30:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121657000341954588"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/aql6FoIg18",
+              "end": 23,
+              "expanded_url": "https://x.com/gilililibo99902/status/2121657000341954588/video/1",
+              "media_key": "13_2121656974374821889",
+              "start": 0,
+              "url": "https://t.co/aql6FoIg18"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121657000341954588",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2121656974374821889"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 755,
+          "impression_count": 133733,
+          "like_count": 10714,
+          "quote_count": 71,
+          "reply_count": 18,
+          "retweet_count": 1023
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/aql6FoIg18"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520 除口令不回",
+        "most_recent_tweet_id": "2121927711576994252",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7471,
+          "following_count": 177,
+          "like_count": 9401,
+          "listed_count": 23,
+          "media_count": 600,
+          "tweet_count": 3725
+        },
+        "url": "https://t.co/aI0OTcltCA",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-11-28T12:40:37.000Z",
+        "description": "❤️ love all time music & cats david from Israel 🇮🇱🇮🇱🇮🇱🇮🇱🇮🇱🇮🇱🇮🇱🇮🇱 born 1968",
+        "id": "1994385871559335936",
+        "is_identity_verified": false,
+        "location": "israel",
+        "most_recent_tweet_id": "2121913815604642059",
+        "name": "i am a boy of the eighties",
+        "pinned_tweet_id": "2093957087218770429",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1994385871559335936/1793124208",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091507722155962368/_4ulyCCg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1959,
+          "following_count": 1663,
+          "like_count": 50954,
+          "listed_count": 2,
+          "media_count": 15349,
+          "tweet_count": 23031
+        },
+        "url": "",
+        "username": "gilililibo99902",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

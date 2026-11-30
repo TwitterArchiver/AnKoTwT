@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2118444560858992874",
+    "created_at": "2026-11-05T20:45:16.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T21:45:16.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118444560858992874"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/mini_pen__/sta…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/mini_pen__/status/2118125652838944822",
+          "start": 6,
+          "url": "https://t.co/c1cA7Vxb1q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118444560858992874",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118125652838944822",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "这其实是我 https://t.co/c1cA7Vxb1q"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4093,
+        "media_key": "3_2118125638959996928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWUYC9vboAA-tt8.jpg",
+        "width": 2894
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2118444560858992874",
+        "created_at": "2026-11-05T20:45:16.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:45:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118444560858992874"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/mini_pen__/sta…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/mini_pen__/status/2118125652838944822",
+              "start": 6,
+              "url": "https://t.co/c1cA7Vxb1q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118444560858992874",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118125652838944822",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "这其实是我 https://t.co/c1cA7Vxb1q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118125638959996928"
+          ]
+        },
+        "author_id": "1858485896481562624",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118125652838944822",
+        "created_at": "2026-11-04T23:38:03.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T00:38:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118125652838944822"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/jP8Jqvrkgw",
+              "end": 23,
+              "expanded_url": "https://x.com/mini_pen__/status/2118125652838944822/photo/1",
+              "media_key": "3_2118125638959996928",
+              "start": 0,
+              "url": "https://t.co/jP8Jqvrkgw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118125652838944822",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2118125638959996928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2521,
+          "impression_count": 476829,
+          "like_count": 32834,
+          "quote_count": 304,
+          "reply_count": 85,
+          "retweet_count": 3572
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/jP8Jqvrkgw"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2118444560858992874",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7439,
+          "following_count": 175,
+          "like_count": 9298,
+          "listed_count": 22,
+          "media_count": 590,
+          "tweet_count": 3691
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-18T12:22:31.000Z",
+        "description": "",
+        "id": "1858485896481562624",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118348213325627801",
+        "name": "🐧",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858485896481562624/1791599620",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115433896531894272/n8jQ9_b7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3418,
+          "following_count": 93,
+          "like_count": 16822,
+          "listed_count": 12,
+          "media_count": 2,
+          "tweet_count": 381
+        },
+        "url": "",
+        "username": "mini_pen__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,325 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2114962558092455937"
+      ],
+      "media_source_tweet_id": [
+        "2114962567638774186"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2115015037190582349",
+    "created_at": "2026-10-27T09:37:34.000Z",
+    "display_text_range": [
+      0,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-27T10:37:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2115015037190582349"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1857071874464735232",
+          "start": 3,
+          "username": "xx10Neko"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1xCWlc346q",
+          "end": 41,
+          "expanded_url": "https://x.com/xx10Neko/status/2114962567638774186/photo/1",
+          "media_key": "3_2114962558092455937",
+          "start": 18,
+          "url": "https://t.co/1xCWlc346q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115015037190582349",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2114962558092455937"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 9
+    },
+    "referenced_tweets": [
+      {
+        "id": "2114962567638774186",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "RT @xx10Neko: 阿米娅 https://t.co/1xCWlc346q"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2114962558092455937",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVnbPbRaMAEzimy.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114962558092455937"
+          ],
+          "media_source_tweet_id": [
+            "2114962567638774186"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2115015037190582349",
+        "created_at": "2026-10-27T09:37:34.000Z",
+        "display_text_range": [
+          0,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T10:37:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115015037190582349"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1857071874464735232",
+              "start": 3,
+              "username": "xx10Neko"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1xCWlc346q",
+              "end": 41,
+              "expanded_url": "https://x.com/xx10Neko/status/2114962567638774186/photo/1",
+              "media_key": "3_2114962558092455937",
+              "start": 18,
+              "url": "https://t.co/1xCWlc346q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115015037190582349",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114962558092455937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2114962567638774186",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "RT @xx10Neko: 阿米娅 https://t.co/1xCWlc346q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2114962558092455937"
+          ]
+        },
+        "author_id": "1857071874464735232",
+        "conversation_id": "2114962567638774186",
+        "created_at": "2026-10-27T06:09:04.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-27T07:09:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2114962567638774186"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1xCWlc346q",
+              "end": 27,
+              "expanded_url": "https://x.com/xx10Neko/status/2114962567638774186/photo/1",
+              "media_key": "3_2114962558092455937",
+              "start": 4,
+              "url": "https://t.co/1xCWlc346q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2114962567638774186",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2114962558092455937"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 18,
+          "impression_count": 1307,
+          "like_count": 129,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 9
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "阿米娅 https://t.co/1xCWlc346q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2115015037190582349",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6941,
+          "following_count": 173,
+          "like_count": 9043,
+          "listed_count": 22,
+          "media_count": 575,
+          "tweet_count": 3629
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-14T14:43:40.000Z",
+        "description": "『 🐾 』✧ Thank you for your love ✧ DM → @AnKoTwT Fanbox ：https://t.co/H8ldNw6RJ3 CN/EN/JP",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 38,
+                "username": "AnKoTwT"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 78,
+                "expanded_url": "https://uwuneko.fanbox.cc",
+                "start": 55,
+                "url": "https://t.co/H8ldNw6RJ3"
+              }
+            ]
+          }
+        },
+        "id": "1857071874464735232",
+        "is_identity_verified": false,
+        "location": "✟",
+        "most_recent_tweet_id": "2114962567638774186",
+        "name": "Ankoku",
+        "pinned_tweet_id": "1934226982163939371",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1857071874464735232/1749100228",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1930492203677450240/LngMop3p_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21810,
+          "following_count": 7,
+          "like_count": 2465,
+          "listed_count": 108,
+          "media_count": 94,
+          "tweet_count": 174
+        },
+        "url": "",
+        "username": "xx10Neko",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

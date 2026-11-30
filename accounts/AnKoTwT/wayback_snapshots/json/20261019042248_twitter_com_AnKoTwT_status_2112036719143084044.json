@@ -1,0 +1,294 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2112036719143084044",
+    "created_at": "2026-10-19T04:22:48.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T05:22:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112036719143084044"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2109850895190200320",
+          "start": 3,
+          "username": "nobunemon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112036719143084044",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 83
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111840000484786218",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @nobunemon: nobu isn't wearing anything under yknow~ \n\nstill here? \n...of course you are- the absolute worst kind of pervert~ \n\nthat's g…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1280,
+        "media_key": "3_2111839996709830656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7DSbpaAAAjz6Y.jpg",
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2112036719143084044",
+        "created_at": "2026-10-19T04:22:48.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T05:22:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112036719143084044"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2109850895190200320",
+              "start": 3,
+              "username": "nobunemon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112036719143084044",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 83
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111840000484786218",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @nobunemon: nobu isn't wearing anything under yknow~ \n\nstill here? \n...of course you are- the absolute worst kind of pervert~ \n\nthat's g…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111839996709830656"
+          ]
+        },
+        "author_id": "2109850895190200320",
+        "conversation_id": "2111840000484786218",
+        "created_at": "2026-10-18T15:21:06.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T16:21:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111840000484786218"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/o31RRv8FQc",
+              "end": 177,
+              "expanded_url": "https://x.com/nobunemon/status/2111840000484786218/photo/1",
+              "media_key": "3_2111839996709830656",
+              "start": 154,
+              "url": "https://t.co/o31RRv8FQc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111840000484786218",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2111839996709830656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 340,
+          "impression_count": 9072,
+          "like_count": 1799,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "nobu isn't wearing anything under yknow~ \n\nstill here? \n...of course you are- the absolute worst kind of pervert~ \n\nthat's gonna cost you stinky oji-san~ https://t.co/o31RRv8FQc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/1515820737",
+                "end": 23,
+                "expanded_url": "http://space.bilibili.com/1515820737",
+                "start": 0,
+                "url": "https://t.co/LRQvNy6qlD"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2112036719143084044",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6811,
+          "following_count": 170,
+          "like_count": 8758,
+          "listed_count": 20,
+          "media_count": 558,
+          "tweet_count": 3566
+        },
+        "url": "https://t.co/LRQvNy6qlD",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-13T03:41:13.000Z",
+        "description": "cute n funny ojou-sama✨ \nget me 🍩 !!~ @nobunemon2 🔥 alt~",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 38,
+                "username": "nobunemon2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "throne.com/nobuchan",
+                "end": 23,
+                "expanded_url": "https://throne.com/nobuchan",
+                "start": 0,
+                "url": "https://t.co/y26NcYmFBE"
+              }
+            ]
+          }
+        },
+        "id": "2109850895190200320",
+        "is_identity_verified": false,
+        "location": "MDNI🚫| $20 dm... ➜ ",
+        "most_recent_tweet_id": "2112012224013508905",
+        "name": "nobu-chan🍀💢",
+        "pinned_tweet_id": "2110004181658632446",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2109850895190200320/1792078485",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111741397548326912/htM0xNJE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 565,
+          "following_count": 6,
+          "like_count": 178,
+          "listed_count": 5,
+          "media_count": 17,
+          "tweet_count": 32
+        },
+        "url": "https://t.co/y26NcYmFBE",
+        "username": "nobunemon",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

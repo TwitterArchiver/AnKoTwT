@@ -1,0 +1,337 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2112810646064476160"
+      ],
+      "media_source_tweet_id": [
+        "2112810654658883661"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2113169160842911822",
+    "created_at": "2026-10-22T07:22:43.000Z",
+    "display_text_range": [
+      0,
+      107
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T08:22:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113169160842911822"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1172740166546599937",
+          "start": 3,
+          "username": "ameisoffline"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/u79vCbpatk",
+          "end": 107,
+          "expanded_url": "https://x.com/ameisoffline/status/2112810654658883661/photo/1",
+          "media_key": "3_2112810646064476160",
+          "start": 84,
+          "url": "https://t.co/u79vCbpatk"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113169160842911822",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2112810646064476160"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 167
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112810654658883661",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ameisoffline: i need to get a fucking grip (continues doing absolutely nothing) https://t.co/u79vCbpatk"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1385,
+        "media_key": "3_2112810646064476160",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVI2FqRWMAAdSM1.jpg",
+        "width": 1201
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112810646064476160"
+          ],
+          "media_source_tweet_id": [
+            "2112810654658883661"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2113169160842911822",
+        "created_at": "2026-10-22T07:22:43.000Z",
+        "display_text_range": [
+          0,
+          107
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T08:22:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113169160842911822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1172740166546599937",
+              "start": 3,
+              "username": "ameisoffline"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/u79vCbpatk",
+              "end": 107,
+              "expanded_url": "https://x.com/ameisoffline/status/2112810654658883661/photo/1",
+              "media_key": "3_2112810646064476160",
+              "start": 84,
+              "url": "https://t.co/u79vCbpatk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113169160842911822",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112810646064476160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 167
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112810654658883661",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ameisoffline: i need to get a fucking grip (continues doing absolutely nothing) https://t.co/u79vCbpatk"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2112810646064476160"
+          ]
+        },
+        "author_id": "1172740166546599937",
+        "conversation_id": "2112810654658883661",
+        "created_at": "2026-10-21T07:38:08.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-21T08:38:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112810654658883661"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/u79vCbpatk",
+              "end": 89,
+              "expanded_url": "https://x.com/ameisoffline/status/2112810654658883661/photo/1",
+              "media_key": "3_2112810646064476160",
+              "start": 66,
+              "url": "https://t.co/u79vCbpatk"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112810654658883661",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2112810646064476160"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 116,
+          "impression_count": 6997,
+          "like_count": 1288,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 167
+        },
+        "reply_settings": "everyone",
+        "text": "i need to get a fucking grip (continues doing absolutely nothing) https://t.co/u79vCbpatk"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2113169160842911822",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6830,
+          "following_count": 170,
+          "like_count": 8875,
+          "listed_count": 20,
+          "media_count": 562,
+          "tweet_count": 3586
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2019-09-14T05:13:47.000Z",
+        "description": "if u have nothing nice to say say it anyway\nf23\nsw : 54.4kg cw: 52.6kg gw: 45.4kg\nheight: 152.4cm\n#shedtwt #edtwt #NEEDY_GIRL_OVERDOSE",
+        "entities": {
+          "description": {
+            "hashtags": [
+              {
+                "end": 106,
+                "start": 98,
+                "tag": "shedtwt"
+              },
+              {
+                "end": 113,
+                "start": 107,
+                "tag": "edtwt"
+              },
+              {
+                "end": 134,
+                "start": 114,
+                "tag": "NEEDY_GIRL_OVERDOSE"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ameisoffline.straw.page",
+                "end": 23,
+                "expanded_url": "https://ameisoffline.straw.page",
+                "start": 0,
+                "url": "https://t.co/PI33o3hzfj"
+              }
+            ]
+          }
+        },
+        "id": "1172740166546599937",
+        "is_identity_verified": false,
+        "location": "under psychiatric watch",
+        "most_recent_tweet_id": "2113166290567200922",
+        "name": "ame🪽",
+        "pinned_tweet_id": "2107653274845217017",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1172740166546599937/1791416595",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107023207844794369/GzCyOAMx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 856,
+          "following_count": 683,
+          "like_count": 2797,
+          "listed_count": 6,
+          "media_count": 169,
+          "tweet_count": 1091
+        },
+        "url": "https://t.co/PI33o3hzfj",
+        "username": "ameisoffline",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2118394021097992637",
+    "created_at": "2026-11-05T20:39:08.000Z",
+    "display_text_range": [
+      15,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T21:39:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118443016587563419"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1930163182695501824",
+          "start": 0,
+          "username": "yuanluvu4ever"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118443016587563419",
+    "in_reply_to_user_id": "1930163182695501824",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118439093852094692",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@yuanluvu4ever (ˆ꜆ . ω . ). ω . ꜀ˆ)友好的递爪"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2118394021097992637",
+        "created_at": "2026-11-05T20:39:08.000Z",
+        "display_text_range": [
+          15,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:39:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118443016587563419"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1930163182695501824",
+              "start": 0,
+              "username": "yuanluvu4ever"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118443016587563419",
+        "in_reply_to_user_id": "1930163182695501824",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118439093852094692",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@yuanluvu4ever (ˆ꜆ . ω . ). ω . ꜀ˆ)友好的递爪"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1930163182695501824",
+        "conversation_id": "2118394021097992637",
+        "created_at": "2026-11-05T20:23:33.000Z",
+        "display_text_range": [
+          9,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:23:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118439093852094692"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1934978221470277632",
+              "start": 0,
+              "username": "AnKoTwT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118439093852094692",
+        "in_reply_to_user_id": "1934978221470277632",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 10,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118394021097992637",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@AnKoTwT 可以做到"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2118443016587563419",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7439,
+          "following_count": 175,
+          "like_count": 9287,
+          "listed_count": 22,
+          "media_count": 590,
+          "tweet_count": 3685
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-04T07:22:28.000Z",
+        "description": "眠眠细雨",
+        "id": "1930163182695501824",
+        "is_identity_verified": false,
+        "location": "u",
+        "most_recent_tweet_id": "2118439093852094692",
+        "name": "鳶",
+        "pinned_tweet_id": "2117909211245908465",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1930163182695501824/1749021946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093892263260684288/ebjWbi9P_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2310,
+          "following_count": 47,
+          "like_count": 1693,
+          "listed_count": 6,
+          "media_count": 16,
+          "tweet_count": 957
+        },
+        "url": "",
+        "username": "yuanluvu4ever",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

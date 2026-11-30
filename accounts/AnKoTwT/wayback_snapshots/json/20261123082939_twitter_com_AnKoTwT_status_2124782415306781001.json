@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124782408046358528"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2124782415306781001",
+    "created_at": "2026-11-23T08:29:39.000Z",
+    "display_text_range": [
+      0,
+      11
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T09:29:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124782415306781001"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/wLeTsDve0G",
+          "end": 35,
+          "expanded_url": "https://x.com/AnKoTwT/status/2124782415306781001/photo/1",
+          "media_key": "3_2124782408046358528",
+          "start": 12,
+          "url": "https://t.co/wLeTsDve0G"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124782415306781001",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124782408046358528"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "笑死我惹，妈惹喵喵喵。 https://t.co/wLeTsDve0G"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 761,
+        "media_key": "3_2124782408046358528",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXy-V7CaMAAia1p.jpg",
+        "width": 1290
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124782408046358528"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2124782415306781001",
+        "created_at": "2026-11-23T08:29:39.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:29:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124782415306781001"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wLeTsDve0G",
+              "end": 35,
+              "expanded_url": "https://x.com/AnKoTwT/status/2124782415306781001/photo/1",
+              "media_key": "3_2124782408046358528",
+              "start": 12,
+              "url": "https://t.co/wLeTsDve0G"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124782415306781001",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124782408046358528"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "笑死我惹，妈惹喵喵喵。 https://t.co/wLeTsDve0G"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 购图在→微店:黑猫の甜品店 🐾 社恐游戏宅 🐾喜欢被喜欢 窝只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2124782415306781001",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7549,
+          "following_count": 181,
+          "like_count": 9609,
+          "listed_count": 25,
+          "media_count": 606,
+          "tweet_count": 3774
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

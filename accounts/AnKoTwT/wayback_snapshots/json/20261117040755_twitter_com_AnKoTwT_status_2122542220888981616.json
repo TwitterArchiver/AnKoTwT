@@ -1,0 +1,365 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2121940770600988672"
+      ],
+      "media_source_tweet_id": [
+        "2121940793191436373"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2122542220888981616",
+    "created_at": "2026-11-17T04:07:55.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:07:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122542220888981616"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1732429508668493824",
+          "start": 3,
+          "username": "xbunnimimi"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/kUtxHuuE4Q",
+          "end": 56,
+          "expanded_url": "https://x.com/xbunnimimi/status/2121940793191436373/video/1",
+          "media_key": "13_2121940770600988672",
+          "start": 33,
+          "url": "https://t.co/kUtxHuuE4Q"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122542220888981616",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "13_2121940770600988672"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 91
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121940793191436373",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @xbunnimimi: good morning btw https://t.co/kUtxHuuE4Q"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 5083,
+        "height": 882,
+        "media_key": "13_2121940770600988672",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121940770600988672/img/EBloN04hTGwP_gxC.jpg",
+        "public_metrics": {
+          "view_count": 2256
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121940770600988672/vid/avc1/884x882/r4ruYXVVXJwwzt_U.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121940770600988672/vid/avc1/360x360/A4PxzcMOuXldbv_F.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121940770600988672/vid/avc1/270x270/nk70Qwvv0JLXrmd_.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121940770600988672/pl/-4khZuhGXpK5HVyx.m3u8"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121940770600988672/vid/avc1/720x720/y4FxOYcg-49me0PN.mp4"
+          }
+        ],
+        "width": 884
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121940770600988672"
+          ],
+          "media_source_tweet_id": [
+            "2121940793191436373"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2122542220888981616",
+        "created_at": "2026-11-17T04:07:55.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:07:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122542220888981616"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1732429508668493824",
+              "start": 3,
+              "username": "xbunnimimi"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kUtxHuuE4Q",
+              "end": 56,
+              "expanded_url": "https://x.com/xbunnimimi/status/2121940793191436373/video/1",
+              "media_key": "13_2121940770600988672",
+              "start": 33,
+              "url": "https://t.co/kUtxHuuE4Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122542220888981616",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121940770600988672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 91
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121940793191436373",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @xbunnimimi: good morning btw https://t.co/kUtxHuuE4Q"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121940770600988672"
+          ]
+        },
+        "author_id": "1732429508668493824",
+        "conversation_id": "2121940793191436373",
+        "created_at": "2026-11-15T12:18:03.000Z",
+        "display_text_range": [
+          0,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T13:18:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121940793191436373"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/kUtxHuuE4Q",
+              "end": 40,
+              "expanded_url": "https://x.com/xbunnimimi/status/2121940793191436373/video/1",
+              "media_key": "13_2121940770600988672",
+              "start": 17,
+              "url": "https://t.co/kUtxHuuE4Q"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121940793191436373",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "13_2121940770600988672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 81,
+          "impression_count": 5224,
+          "like_count": 814,
+          "quote_count": 1,
+          "reply_count": 13,
+          "retweet_count": 91
+        },
+        "reply_settings": "everyone",
+        "text": "good morning btw https://t.co/kUtxHuuE4Q"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520 除口令不回",
+        "most_recent_tweet_id": "2122542220888981616",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7486,
+          "following_count": 176,
+          "like_count": 9461,
+          "listed_count": 25,
+          "media_count": 599,
+          "tweet_count": 3740
+        },
+        "url": "https://t.co/aI0OTcltCA",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-12-06T15:59:28.000Z",
+        "description": "| ♀️| ♱ | ᶻ 𝘇 𐰁 (っ. -｡)\ncosplays in highlights ! \n@SeedFeetLover my love \nhttps://t.co/c04wUHJMn2 \nbackup: @bunnimimiw\n🥧 | 🫳🫀",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 64,
+                "start": 50,
+                "username": "SeedFeetLover"
+              },
+              {
+                "end": 118,
+                "start": 107,
+                "username": "bunnimimiw"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "xbunnimimi.straw.page",
+                "end": 97,
+                "expanded_url": "https://xbunnimimi.straw.page",
+                "start": 74,
+                "url": "https://t.co/c04wUHJMn2"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "throne.com/xbunnimimi",
+                "end": 23,
+                "expanded_url": "https://throne.com/xbunnimimi",
+                "start": 0,
+                "url": "https://t.co/Kx56QE6gdJ"
+              }
+            ]
+          }
+        },
+        "id": "1732429508668493824",
+        "is_identity_verified": false,
+        "location": "♡  lolicon  ♡",
+        "most_recent_tweet_id": "2122498932701868218",
+        "name": "yui ₊˚⊹♡",
+        "pinned_tweet_id": "2008228706913804646",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1732429508668493824/1793129850",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103766545847472128/tnSrPR0-_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 12202,
+          "following_count": 709,
+          "like_count": 47694,
+          "listed_count": 37,
+          "media_count": 4204,
+          "tweet_count": 21781
+        },
+        "url": "https://t.co/Kx56QE6gdJ",
+        "username": "xbunnimimi",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

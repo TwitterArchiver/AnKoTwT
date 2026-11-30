@@ -1,0 +1,243 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2126704863652552981",
+    "created_at": "2026-11-28T15:53:42.000Z",
+    "display_text_range": [
+      9,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T16:53:42.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126706104763912615"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 8,
+          "id": "2090111194325782529",
+          "start": 0,
+          "username": "Hetun3k"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126706104763912615",
+    "in_reply_to_user_id": "2090111194325782529",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126705534372045069",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Hetun3k 算👁👁"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2126704863652552981",
+        "created_at": "2026-11-28T15:53:42.000Z",
+        "display_text_range": [
+          9,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:53:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126706104763912615"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2090111194325782529",
+              "start": 0,
+              "username": "Hetun3k"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126706104763912615",
+        "in_reply_to_user_id": "2090111194325782529",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126705534372045069",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Hetun3k 算👁👁"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2090111194325782529",
+        "conversation_id": "2126704863652552981",
+        "created_at": "2026-11-28T15:51:26.000Z",
+        "display_text_range": [
+          9,
+          14
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:51:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126705534372045069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1934978221470277632",
+              "start": 0,
+              "username": "AnKoTwT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126705534372045069",
+        "in_reply_to_user_id": "1934978221470277632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126704863652552981",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AnKoTwT 这算催眠吗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 购图在→微店:黑猫甜品店 🐾 社恐游戏宅 🐾喜欢被喜欢 窝只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520购图定制陪玩私",
+        "most_recent_tweet_id": "2126706104763912615",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7724,
+          "following_count": 194,
+          "like_count": 9661,
+          "listed_count": 25,
+          "media_count": 591,
+          "tweet_count": 3773
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-19T16:19:13.000Z",
+        "description": "Come and chat.\n来和我聊天啊",
+        "id": "2090111194325782529",
+        "is_identity_verified": false,
+        "location": "1km",
+        "most_recent_tweet_id": "2126705534372045069",
+        "name": "Hetun",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090111194325782529/1787156860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090111463759532032/poP-5Kfe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9,
+          "following_count": 73,
+          "like_count": 3325,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 395
+        },
+        "url": "",
+        "username": "Hetun3k",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

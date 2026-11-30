@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2123105806535278907",
+    "created_at": "2026-11-18T17:27:24.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:27:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123105806535278907"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/velcrave/statu…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/velcrave/status/2123084957408964804",
+          "start": 13,
+          "url": "https://t.co/69m52RigVh"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123105806535278907",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123084957408964804",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我想这样对待我喜欢的人。 https://t.co/69m52RigVh"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1135,
+        "media_key": "3_2123084847572733952",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXa2a5eWUAATj_n.jpg",
+        "width": 1771
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2123105806535278907",
+        "created_at": "2026-11-18T17:27:24.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:27:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123105806535278907"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/velcrave/statu…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/velcrave/status/2123084957408964804",
+              "start": 13,
+              "url": "https://t.co/69m52RigVh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123105806535278907",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123084957408964804",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我想这样对待我喜欢的人。 https://t.co/69m52RigVh"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123084847572733952"
+          ]
+        },
+        "author_id": "2094371876013584384",
+        "conversation_id": "2123084957408964804",
+        "created_at": "2026-11-18T16:04:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:04:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123084957408964804"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/tz4fzQGkqH",
+              "end": 23,
+              "expanded_url": "https://x.com/velcrave/status/2123084957408964804/photo/1",
+              "media_key": "3_2123084847572733952",
+              "start": 0,
+              "url": "https://t.co/tz4fzQGkqH"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123084957408964804",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2123084847572733952"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 77,
+          "impression_count": 3293,
+          "like_count": 401,
+          "quote_count": 8,
+          "reply_count": 3,
+          "retweet_count": 83
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/tz4fzQGkqH"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2123105806535278907",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7482,
+          "following_count": 177,
+          "like_count": 9524,
+          "listed_count": 25,
+          "media_count": 604,
+          "tweet_count": 3753
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-31T10:33:16.000Z",
+        "description": "ㅤ",
+        "id": "2094371876013584384",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123084957408964804",
+        "name": "morne",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121917768366735361/Ww94DB8T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1046,
+          "following_count": 967,
+          "like_count": 846,
+          "listed_count": 0,
+          "media_count": 18,
+          "tweet_count": 33
+        },
+        "url": "",
+        "username": "velcrave",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

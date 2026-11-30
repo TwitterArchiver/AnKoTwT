@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2121211942518042855",
+    "created_at": "2026-11-13T12:33:29.000Z",
+    "display_text_range": [
+      12,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T13:33:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121219900761153563"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1835695498419937280",
+          "start": 0,
+          "username": "ErroR_eroi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121219900761153563",
+    "in_reply_to_user_id": "1835695498419937280",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121211942518042855",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@ErroR_eroi 我也想学这个~好可爱呀宝宝"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 19000,
+        "height": 1280,
+        "media_key": "13_2121211836691632128",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121211836691632128/img/qqfpRRLqIJW80POC.jpg",
+        "public_metrics": {
+          "view_count": 205
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121211836691632128/vid/avc1/320x568/jJrwH8J2HXwJeImY.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121211836691632128/vid/avc1/480x852/8RYFqW1IPEcrR7a_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121211836691632128/vid/avc1/720x1280/7CVBCZDN69s_1024.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121211836691632128/pl/VuwI0SpSkmB-NZNU.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2121211942518042855",
+        "created_at": "2026-11-13T12:33:29.000Z",
+        "display_text_range": [
+          12,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:33:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121219900761153563"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1835695498419937280",
+              "start": 0,
+              "username": "ErroR_eroi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121219900761153563",
+        "in_reply_to_user_id": "1835695498419937280",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121211942518042855",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ErroR_eroi 我也想学这个~好可爱呀宝宝"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121211836691632128"
+          ]
+        },
+        "author_id": "1835695498419937280",
+        "conversation_id": "2121211942518042855",
+        "created_at": "2026-11-13T12:01:51.000Z",
+        "display_text_range": [
+          0,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T13:01:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121211942518042855"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/OaKfDgr32y",
+              "end": 33,
+              "expanded_url": "https://x.com/ErroR_eroi/status/2121211942518042855/video/1",
+              "media_key": "13_2121211836691632128",
+              "start": 10,
+              "url": "https://t.co/OaKfDgr32y"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121211942518042855",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121211836691632128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 610,
+          "like_count": 32,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "重新发一下阿米娅🐰 https://t.co/OaKfDgr32y"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520 纯绿无线下不约不卖",
+        "most_recent_tweet_id": "2121219900761153563",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7466,
+          "following_count": 177,
+          "like_count": 9379,
+          "listed_count": 22,
+          "media_count": 598,
+          "tweet_count": 3716
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-09-16T15:01:35.000Z",
+        "description": "コスプレやイラストを投稿しています❤️アマチュア絵師で、美少女を描くのが大好きです☺️🥺",
+        "id": "1835695498419937280",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121211942518042855",
+        "name": "ErroR🤍",
+        "pinned_tweet_id": "2055281809941025178",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1835695498419937280/1745762792",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2005653125244608512/jmw6UvXg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31236,
+          "following_count": 439,
+          "like_count": 2540,
+          "listed_count": 112,
+          "media_count": 75,
+          "tweet_count": 231
+        },
+        "url": "",
+        "username": "ErroR_eroi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2112067592160788483",
+    "created_at": "2026-10-19T06:25:28.000Z",
+    "display_text_range": [
+      0,
+      12
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T07:25:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2112067592160788483"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/tanabejyuukou_…",
+          "end": 36,
+          "expanded_url": "https://twitter.com/tanabejyuukou_9/status/2111875341040124165",
+          "start": 13,
+          "url": "https://t.co/9zB2HKNWv0"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112067592160788483",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111875341040124165",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我就这样被夹在中间嗯啊。 https://t.co/9zB2HKNWv0"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1216,
+        "media_key": "3_2111875307221454848",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU7jZxjakAAfF0c.jpg",
+        "width": 832
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2112067592160788483",
+        "created_at": "2026-10-19T06:25:28.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T07:25:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112067592160788483"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/tanabejyuukou_…",
+              "end": 36,
+              "expanded_url": "https://twitter.com/tanabejyuukou_9/status/2111875341040124165",
+              "start": 13,
+              "url": "https://t.co/9zB2HKNWv0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112067592160788483",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111875341040124165",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我就这样被夹在中间嗯啊。 https://t.co/9zB2HKNWv0"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111875307221454848"
+          ]
+        },
+        "author_id": "1523902442030923776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2111875341040124165",
+        "created_at": "2026-10-18T17:41:32.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T18:41:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111875341040124165"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/A0SO8cbUB8",
+              "end": 32,
+              "expanded_url": "https://x.com/tanabejyuukou_9/status/2111875341040124165/photo/1",
+              "media_key": "3_2111875307221454848",
+              "start": 9,
+              "url": "https://t.co/A0SO8cbUB8"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111875341040124165",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2111875307221454848"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 762,
+          "impression_count": 35468,
+          "like_count": 5413,
+          "quote_count": 4,
+          "reply_count": 4,
+          "retweet_count": 214
+        },
+        "reply_settings": "everyone",
+        "text": "ちっちゃい管理人 https://t.co/A0SO8cbUB8"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/1515820737",
+                "end": 23,
+                "expanded_url": "http://space.bilibili.com/1515820737",
+                "start": 0,
+                "url": "https://t.co/LRQvNy6qlD"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2112067592160788483",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6811,
+          "following_count": 170,
+          "like_count": 8780,
+          "listed_count": 20,
+          "media_count": 558,
+          "tweet_count": 3568
+        },
+        "url": "https://t.co/LRQvNy6qlD",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-05-10T05:47:25.000Z",
+        "description": "AIGC　pixiv　https://t.co/mHwGUwNAWD\nピクスペhttps://t.co/o0NfhqIbDQ\nhttps://t.co/ATLiobBQNG\nfansky深淵https://t.co/dSl9In2JvX\n旧https://t.co/oIKhOxcEwo\nサブ",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "x.gd/Nd7yC",
+                "end": 34,
+                "expanded_url": "https://x.gd/Nd7yC",
+                "start": 11,
+                "url": "https://t.co/mHwGUwNAWD"
+              },
+              {
+                "display_url": "x.gd/PHUQ1",
+                "end": 62,
+                "expanded_url": "https://x.gd/PHUQ1",
+                "start": 39,
+                "url": "https://t.co/o0NfhqIbDQ"
+              },
+              {
+                "display_url": "x.gd/FjdUW",
+                "end": 86,
+                "expanded_url": "https://x.gd/FjdUW",
+                "start": 63,
+                "url": "https://t.co/ATLiobBQNG"
+              },
+              {
+                "display_url": "x.gd/118HF",
+                "end": 118,
+                "expanded_url": "https://x.gd/118HF",
+                "start": 95,
+                "url": "https://t.co/dSl9In2JvX"
+              },
+              {
+                "display_url": "x.gd/I29hK",
+                "end": 143,
+                "expanded_url": "https://x.gd/I29hK",
+                "start": 120,
+                "url": "https://t.co/oIKhOxcEwo"
+              }
+            ]
+          }
+        },
+        "id": "1523902442030923776",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2112052251305112017",
+        "name": "田辺重工",
+        "pinned_tweet_id": "1970376075210617275",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1523902442030923776/1759770368",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1975247315284992003/vNP9DJAc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 116423,
+          "following_count": 1887,
+          "like_count": 41895,
+          "listed_count": 562,
+          "media_count": 5403,
+          "tweet_count": 17675
+        },
+        "url": "",
+        "username": "tanabejyuukou_9",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

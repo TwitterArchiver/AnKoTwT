@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2117632461912092692",
+    "created_at": "2026-11-03T14:58:17.000Z",
+    "display_text_range": [
+      0,
+      8
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T15:58:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117632461912092692"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/endfieldworld/…",
+          "end": 32,
+          "expanded_url": "https://twitter.com/endfieldworld/status/2117480084416172490",
+          "start": 9,
+          "url": "https://t.co/0yRFahKgXw"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117632461912092692",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117480084416172490",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "神，怎么这么好看 https://t.co/0yRFahKgXw"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3567,
+        "media_key": "3_2117480052984094720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLM46kXoAAvPsa.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3567,
+        "media_key": "3_2117480063062982656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLM5gHXQAAOC9l.jpg",
+        "width": 4096
+      },
+      {
+        "height": 3567,
+        "media_key": "3_2117480074450436096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWLM6KiWAAAtQ28.jpg",
+        "width": 4096
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2117632461912092692",
+        "created_at": "2026-11-03T14:58:17.000Z",
+        "display_text_range": [
+          0,
+          8
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T15:58:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117632461912092692"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/endfieldworld/…",
+              "end": 32,
+              "expanded_url": "https://twitter.com/endfieldworld/status/2117480084416172490",
+              "start": 9,
+              "url": "https://t.co/0yRFahKgXw"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117632461912092692",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117480084416172490",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "神，怎么这么好看 https://t.co/0yRFahKgXw"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117480052984094720",
+            "3_2117480063062982656",
+            "3_2117480074450436096"
+          ]
+        },
+        "author_id": "1953602589544919042",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117480084416172490",
+        "created_at": "2026-11-03T04:52:47.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:52:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117480084416172490"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 90,
+              "start": 72,
+              "tag": "ArknightsEndfield"
+            },
+            {
+              "end": 100,
+              "start": 91,
+              "tag": "エンドフィールド"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Rumeng Studio Arknights: Endfield Si",
+              "display_url": "orzgk.com/product/rumeng…",
+              "end": 70,
+              "expanded_url": "https://www.orzgk.com/product/rumeng-studio-si-arknights-endfield/?ref=EndfieldWorld",
+              "images": [
+                {
+                  "height": 2230,
+                  "url": "https://pbs.twimg.com/news_img/2117480091751993344/QSLmssVe?format=jpg&name=orig",
+                  "width": 2560
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2117480091751993344/QSLmssVe?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 47,
+              "status": 200,
+              "title": "Rumeng Studio - Si Arknights: Endfield - OrzGK",
+              "unwound_url": "https://www.orzgk.com/product/rumeng-studio-si-arknights-endfield/?ref=EndfieldWorld",
+              "url": "https://t.co/NNOTvvE4Qg"
+            },
+            {
+              "display_url": "pic.x.com/SVpafioPgf",
+              "end": 124,
+              "expanded_url": "https://x.com/EndfieldWorld/status/2117480084416172490/photo/1",
+              "media_key": "3_2117480052984094720",
+              "start": 101,
+              "url": "https://t.co/SVpafioPgf"
+            },
+            {
+              "display_url": "pic.x.com/SVpafioPgf",
+              "end": 124,
+              "expanded_url": "https://x.com/EndfieldWorld/status/2117480084416172490/photo/1",
+              "media_key": "3_2117480063062982656",
+              "start": 101,
+              "url": "https://t.co/SVpafioPgf"
+            },
+            {
+              "display_url": "pic.x.com/SVpafioPgf",
+              "end": 124,
+              "expanded_url": "https://x.com/EndfieldWorld/status/2117480084416172490/photo/1",
+              "media_key": "3_2117480074450436096",
+              "start": 101,
+              "url": "https://t.co/SVpafioPgf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117480084416172490",
+        "lang": "no",
+        "media_metadata": [
+          {
+            "media_key": "3_2117480052984094720"
+          },
+          {
+            "media_key": "3_2117480063062982656"
+          },
+          {
+            "media_key": "3_2117480074450436096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 563,
+          "impression_count": 44401,
+          "like_count": 1907,
+          "quote_count": 6,
+          "reply_count": 3,
+          "retweet_count": 88
+        },
+        "reply_settings": "everyone",
+        "text": "Si GK Figure by Rumeng Studio\n\nPre-order Link:\nhttps://t.co/NNOTvvE4Qg\n\n#ArknightsEndfield #エンドフィールド https://t.co/SVpafioPgf"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2117632461912092692",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7357,
+          "following_count": 173,
+          "like_count": 9229,
+          "listed_count": 22,
+          "media_count": 582,
+          "tweet_count": 3670
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-07T23:42:21.000Z",
+        "description": "(Fan Page) Welcome everyone 🌘✨ Here you'll find everything about the game: news, memes, guides, updates, and more",
+        "id": "1953602589544919042",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117605954631942542",
+        "name": "Endfield World",
+        "pinned_tweet_id": "2100587738986651725",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1953602589544919042/1769009684",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2051006673335066624/m_IYhNGd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 16744,
+          "following_count": 2,
+          "like_count": 449,
+          "listed_count": 34,
+          "media_count": 592,
+          "tweet_count": 810
+        },
+        "url": "",
+        "username": "EndfieldWorld",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

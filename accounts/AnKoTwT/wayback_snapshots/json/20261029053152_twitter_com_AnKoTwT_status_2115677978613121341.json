@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2115677978613121341",
+    "created_at": "2026-10-29T05:31:52.000Z",
+    "display_text_range": [
+      0,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-29T06:31:52.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2115677978613121341"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/nymphience/sta…",
+          "end": 47,
+          "expanded_url": "https://twitter.com/nymphience/status/2115242753076412757",
+          "start": 24,
+          "url": "https://t.co/62iH1qS9XG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2115677978613121341",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2115242753076412757",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "这个豪华版被我原价卖掉了😭然后现在收要一千多。 https://t.co/62iH1qS9XG"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2115242748429176833",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVraEpnXkAEzWg3.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2115677978613121341",
+        "created_at": "2026-10-29T05:31:52.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-29T06:31:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2115677978613121341"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/nymphience/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/nymphience/status/2115242753076412757",
+              "start": 24,
+              "url": "https://t.co/62iH1qS9XG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115677978613121341",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2115242753076412757",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "这个豪华版被我原价卖掉了😭然后现在收要一千多。 https://t.co/62iH1qS9XG"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2115242748429176833"
+          ]
+        },
+        "author_id": "1756539772099547137",
+        "conversation_id": "2115242753076412757",
+        "created_at": "2026-10-28T00:42:26.000Z",
+        "display_text_range": [
+          0,
+          58
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-28T01:42:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2115242753076412757"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KcaFjTwtx6",
+              "end": 82,
+              "expanded_url": "https://x.com/nymphience/status/2115242753076412757/photo/1",
+              "media_key": "3_2115242748429176833",
+              "start": 59,
+              "url": "https://t.co/KcaFjTwtx6"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2115242753076412757",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2115242748429176833"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 858,
+          "impression_count": 64769,
+          "like_count": 5609,
+          "quote_count": 8,
+          "reply_count": 16,
+          "retweet_count": 221
+        },
+        "reply_settings": "everyone",
+        "text": "She’s so perfect I might just get the original version too https://t.co/KcaFjTwtx6"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2115677978613121341",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6945,
+          "following_count": 173,
+          "like_count": 9075,
+          "listed_count": 22,
+          "media_count": 577,
+          "tweet_count": 3635
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-11T04:45:00.000Z",
+        "description": "",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "tiktok.com/@nymphfrill?_r…",
+                "end": 23,
+                "expanded_url": "https://www.tiktok.com/@nymphfrill?_r=1&_t=ZS-92dFgBLd8Ph",
+                "start": 0,
+                "url": "https://t.co/BeHybfuyGj"
+              }
+            ]
+          }
+        },
+        "id": "1756539772099547137",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2115664229491507278",
+        "name": "luella",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1756539772099547137/1793057930",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115656366220070912/tJSO2Ufn_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3979,
+          "following_count": 186,
+          "like_count": 25454,
+          "listed_count": 7,
+          "media_count": 1204,
+          "tweet_count": 4864
+        },
+        "url": "https://t.co/BeHybfuyGj",
+        "username": "nymphience",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

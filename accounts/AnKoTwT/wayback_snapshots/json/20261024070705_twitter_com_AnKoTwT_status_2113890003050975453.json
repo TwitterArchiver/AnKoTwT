@@ -1,0 +1,352 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2113872904509366357",
+    "created_at": "2026-10-24T07:07:05.000Z",
+    "display_text_range": [
+      22,
+      62
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-24T08:07:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113890003050975453"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1939914447017119744",
+          "start": 0,
+          "username": "HEIMAO529"
+        },
+        {
+          "end": 21,
+          "id": "1892206147266121728",
+          "start": 11,
+          "username": "yuki26798"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113890003050975453",
+    "in_reply_to_user_id": "1939914447017119744",
+    "lang": "no",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113872904509366357",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HEIMAO529 @yuki26798 prprprprprprprprprprprrpprrpprprrprprppr"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1952,
+        "media_key": "3_2113872894661132288",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVX8MqqagAAlXBT.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1642,
+        "media_key": "3_2113872894602436608",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVX8Mqca4AA0LbU.jpg",
+        "width": 1135
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2113872904509366357",
+        "created_at": "2026-10-24T07:07:05.000Z",
+        "display_text_range": [
+          22,
+          62
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T08:07:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113890003050975453"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1939914447017119744",
+              "start": 0,
+              "username": "HEIMAO529"
+            },
+            {
+              "end": 21,
+              "id": "1892206147266121728",
+              "start": 11,
+              "username": "yuki26798"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113890003050975453",
+        "in_reply_to_user_id": "1939914447017119744",
+        "lang": "no",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113872904509366357",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HEIMAO529 @yuki26798 prprprprprprprprprprprrpprrpprprrprprppr"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113872894661132288",
+            "3_2113872894602436608"
+          ]
+        },
+        "author_id": "1939914447017119744",
+        "conversation_id": "2113872904509366357",
+        "created_at": "2026-10-24T05:59:08.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-24T06:59:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113872904509366357"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 11,
+              "start": 5,
+              "tag": "NIKKE"
+            },
+            {
+              "end": 18,
+              "start": 12,
+              "tag": "Blanc"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/FI8MgOIiZr",
+              "end": 42,
+              "expanded_url": "https://x.com/HEIMAO529/status/2113872904509366357/photo/1",
+              "media_key": "3_2113872894661132288",
+              "start": 19,
+              "url": "https://t.co/FI8MgOIiZr"
+            },
+            {
+              "display_url": "pic.x.com/FI8MgOIiZr",
+              "end": 42,
+              "expanded_url": "https://x.com/HEIMAO529/status/2113872904509366357/photo/1",
+              "media_key": "3_2113872894602436608",
+              "start": 19,
+              "url": "https://t.co/FI8MgOIiZr"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113872904509366357",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2113872894661132288"
+          },
+          {
+            "media_key": "3_2113872894602436608"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 422,
+          "like_count": 35,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "幸運🐇🐇\n#NIKKE #Blanc https://t.co/FI8MgOIiZr"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2113890003050975453",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6892,
+          "following_count": 172,
+          "like_count": 8979,
+          "listed_count": 21,
+          "media_count": 568,
+          "tweet_count": 3606
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-07-01T05:10:41.000Z",
+        "description": "啊啊，啊，嗯，啊，名字是黑貓\n不要門，加我必須陪我玩\n我的第一次给她了@yuki26798\n剩下忘了",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 45,
+                "start": 35,
+                "username": "yuki26798"
+              }
+            ]
+          }
+        },
+        "id": "1939914447017119744",
+        "is_identity_verified": false,
+        "location": "北校c栋",
+        "most_recent_tweet_id": "2113877881801850914",
+        "name": "くろねこ",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1939914447017119744/1782397135",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111468027371978752/jKSrlyNk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 462,
+          "following_count": 313,
+          "like_count": 9384,
+          "listed_count": 1,
+          "media_count": 67,
+          "tweet_count": 784
+        },
+        "url": "",
+        "username": "HEIMAO529",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-19T13:34:45.000Z",
+        "description": "萬人是我，我即萬人\n主人@HEIMAO529",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 22,
+                "start": 12,
+                "username": "HEIMAO529"
+              }
+            ]
+          }
+        },
+        "id": "1892206147266121728",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2113874742386298986",
+        "name": "kissshot",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1892206147266121728/1764805759",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073161484771983360/WpyZuB7f_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 67,
+          "following_count": 177,
+          "like_count": 791,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 143
+        },
+        "url": "",
+        "username": "yuki26798",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

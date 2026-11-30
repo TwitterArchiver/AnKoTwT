@@ -1,0 +1,206 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2126703543373721600"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2126703594628132951",
+    "created_at": "2026-11-28T15:43:43.000Z",
+    "display_text_range": [
+      0,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T16:43:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2126703594628132951"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/F67bPlBwJG",
+          "end": 42,
+          "expanded_url": "https://x.com/AnKoTwT/status/2126703594628132951/video/1",
+          "media_key": "13_2126703543373721600",
+          "start": 19,
+          "url": "https://t.co/F67bPlBwJG"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126703594628132951",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2126703543373721600"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "昨天拍了布兰儿，这个没发哔哩哔哩🌚。 https://t.co/F67bPlBwJG"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 10066,
+        "height": 1280,
+        "media_key": "13_2126703543373721600",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126703543373721600/img/XwlZmrKyc53RCdzU.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126703543373721600/vid/avc1/320x568/6CdJW8SQcUbvbWqb.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126703543373721600/vid/avc1/480x852/pwUv4smIiS9IyHgA.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126703543373721600/vid/avc1/720x1280/8xJUK0gzgJK9P0z1.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126703543373721600/pl/EvTDG0s1oLxiwTSA.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2126703543373721600"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2126703594628132951",
+        "created_at": "2026-11-28T15:43:43.000Z",
+        "display_text_range": [
+          0,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:43:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126703594628132951"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/F67bPlBwJG",
+              "end": 42,
+              "expanded_url": "https://x.com/AnKoTwT/status/2126703594628132951/video/1",
+              "media_key": "13_2126703543373721600",
+              "start": 19,
+              "url": "https://t.co/F67bPlBwJG"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126703594628132951",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2126703543373721600"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "昨天拍了布兰儿，这个没发哔哩哔哩🌚。 https://t.co/F67bPlBwJG"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 购图在→微店:黑猫甜品店 🐾 社恐游戏宅 🐾喜欢被喜欢 窝只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520购图定制陪玩私",
+        "most_recent_tweet_id": "2126703594628132951",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7724,
+          "following_count": 194,
+          "like_count": 9661,
+          "listed_count": 25,
+          "media_count": 591,
+          "tweet_count": 3771
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

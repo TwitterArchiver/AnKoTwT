@@ -1,0 +1,348 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2124133244216168834",
+    "created_at": "2026-11-21T13:31:30.000Z",
+    "display_text_range": [
+      0,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-21T14:31:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124133603173101725"
+    ],
+    "entities": {},
+    "geo": {},
+    "id": "2124133603173101725",
+    "in_reply_to_user_id": "1934978221470277632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124133244216168834",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "有多家俱乐部技术tag，服务态度好不烧心，不高冷。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124133231864041472",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpv65Tb0AATxV1.jpg",
+        "width": 1536
+      },
+      {
+        "height": 1109,
+        "media_key": "3_2124133231847198720",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpv65Pa0AAQFL1.jpg",
+        "width": 1271
+      },
+      {
+        "height": 1280,
+        "media_key": "3_2124133231834583040",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXpv65MaUAAV4nW.jpg",
+        "width": 1630
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2124133244216168834",
+        "created_at": "2026-11-21T13:31:30.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:31:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124133603173101725"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124133603173101725",
+        "in_reply_to_user_id": "1934978221470277632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124133244216168834",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有多家俱乐部技术tag，服务态度好不烧心，不高冷。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124133231864041472",
+            "3_2124133231847198720",
+            "3_2124133231834583040"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597310615553",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597218340864",
+              "name": "Video Games - Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10044801920",
+              "name": "Overwatch"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "10044801920",
+              "name": "Overwatch"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2124133244216168834",
+        "created_at": "2026-11-21T13:30:04.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:30:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124133244216168834"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/xR3NuDHwqy",
+              "end": 164,
+              "expanded_url": "https://x.com/AnKoTwT/status/2124133244216168834/photo/1",
+              "media_key": "3_2124133231864041472",
+              "start": 141,
+              "url": "https://t.co/xR3NuDHwqy"
+            },
+            {
+              "display_url": "pic.x.com/xR3NuDHwqy",
+              "end": 164,
+              "expanded_url": "https://x.com/AnKoTwT/status/2124133244216168834/photo/2",
+              "media_key": "3_2124133231847198720",
+              "start": 141,
+              "url": "https://t.co/xR3NuDHwqy"
+            },
+            {
+              "display_url": "pic.x.com/xR3NuDHwqy",
+              "end": 164,
+              "expanded_url": "https://x.com/AnKoTwT/status/2124133244216168834/photo/3",
+              "media_key": "3_2124133231834583040",
+              "start": 141,
+              "url": "https://t.co/xR3NuDHwqy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124133244216168834",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124133231864041472"
+          },
+          {
+            "media_key": "3_2124133231847198720"
+          },
+          {
+            "media_key": "3_2124133231834583040"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "打打广告，接陪玩。（ow/三角洲/Steam联机）别的fps也能接，不过玩得一般\now辅助单排大师二，直播打的，快速可补c位，主玩枪位。美服欧服也可接，我能租号，要➕10r\n三角洲kd现在1.3 玩狗和回响/女医/蝶\n有意可以滴滴我喵(๑•̀ㅂ•́)و✧\n赚点生活费饭钱cos服钱 https://t.co/xR3NuDHwqy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 购图在→微店:黑猫の甜品店 🐾 社恐游戏宅 🐾喜欢被喜欢 窝只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2124133603173101725",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7484,
+          "following_count": 181,
+          "like_count": 9576,
+          "listed_count": 25,
+          "media_count": 604,
+          "tweet_count": 3766
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

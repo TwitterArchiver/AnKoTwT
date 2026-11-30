@@ -1,0 +1,252 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2123091697253195826",
+    "created_at": "2026-11-18T16:31:20.000Z",
+    "display_text_range": [
+      0,
+      42
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T17:31:20.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123091697253195826"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "3041807868",
+          "start": 3,
+          "username": "katuoabc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123091697253195826",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 22
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123008664139366493",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @katuoabc: クロのフィギュアの予約もきましたね。\nとても楽しみです。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2123091697253195826",
+        "created_at": "2026-11-18T16:31:20.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T17:31:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123091697253195826"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "3041807868",
+              "start": 3,
+              "username": "katuoabc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123091697253195826",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123008664139366493",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @katuoabc: クロのフィギュアの予約もきましたね。\nとても楽しみです。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3041807868",
+        "conversation_id": "2123008664139366493",
+        "created_at": "2026-11-18T11:01:23.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T12:01:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123008664139366493"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/medicos_et_02/…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/medicos_et_02/status/2122978135884861907",
+              "start": 29,
+              "url": "https://t.co/CLdTyAuJRO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123008664139366493",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 182,
+          "impression_count": 26992,
+          "like_count": 606,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 22
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122978135884861907",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "クロのフィギュアの予約もきましたね。\nとても楽しみです。 https://t.co/CLdTyAuJRO"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2123091697253195826",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7481,
+          "following_count": 177,
+          "like_count": 9499,
+          "listed_count": 25,
+          "media_count": 604,
+          "tweet_count": 3749
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2015-02-25T23:45:44.000Z",
+        "description": "プリズマイリヤとvtuberにはまってます。youtubeのアカウントはisono katuoです。よろしくお願いいたします。\nアイコンはあらた(@y3010607)先生に描いていただきました※無断転載禁止",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 82,
+                "start": 73,
+                "username": "y3010607"
+              }
+            ]
+          }
+        },
+        "id": "3041807868",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123008664139366493",
+        "name": "かつお(isono katuo)🌲🍼💖🐶🖤🍶💬🔁💙🎀🌟🔔🐾🌨⛄🥐🎀",
+        "pinned_tweet_id": "2078857401957245290",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3041807868/1721391719",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1758711225280864256/4k5iHWPL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 531,
+          "following_count": 3768,
+          "like_count": 48275,
+          "listed_count": 11,
+          "media_count": 1324,
+          "tweet_count": 8595
+        },
+        "url": "",
+        "username": "katuoabc",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

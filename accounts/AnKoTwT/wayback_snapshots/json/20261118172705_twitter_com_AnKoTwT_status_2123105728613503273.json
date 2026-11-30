@@ -1,0 +1,296 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2123105728613503273",
+    "created_at": "2026-11-18T17:27:05.000Z",
+    "display_text_range": [
+      0,
+      3
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-18T18:27:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2123105728613503273"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sixu495472/sta…",
+          "end": 27,
+          "expanded_url": "https://twitter.com/sixu495472/status/2122903120602943494",
+          "start": 4,
+          "url": "https://t.co/UsJlWXcSna"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123105728613503273",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122903120602943494",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "好好笑 https://t.co/UsJlWXcSna"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 2966,
+        "height": 960,
+        "media_key": "13_2122699789624324096",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122699789624324096/img/I5El_rKlkXInU2lS.jpg",
+        "public_metrics": {
+          "view_count": 78512
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122699789624324096/vid/avc1/320x426/hxmEGiGKzXAke4_c.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122699789624324096/vid/avc1/480x640/Dt-PFqbz31bqoUu_.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2122699789624324096/vid/avc1/720x960/CkpL7fQXtnKCOiU9.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2122699789624324096/pl/LEC7QUyYV-T-vJ3A.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2123105728613503273",
+        "created_at": "2026-11-18T17:27:05.000Z",
+        "display_text_range": [
+          0,
+          3
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:27:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123105728613503273"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sixu495472/sta…",
+              "end": 27,
+              "expanded_url": "https://twitter.com/sixu495472/status/2122903120602943494",
+              "start": 4,
+              "url": "https://t.co/UsJlWXcSna"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123105728613503273",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122903120602943494",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "好好笑 https://t.co/UsJlWXcSna"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2122699789624324096"
+          ]
+        },
+        "author_id": "1880176913555288064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          }
+        ],
+        "conversation_id": "2122903120602943494",
+        "created_at": "2026-11-18T04:02:00.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T05:02:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122903120602943494"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hbDIhb5DZq",
+              "end": 34,
+              "expanded_url": "https://x.com/sixu495472/status/2122903120602943494/video/1",
+              "media_key": "13_2122699789624324096",
+              "start": 11,
+              "url": "https://t.co/hbDIhb5DZq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122903120602943494",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2122699789624324096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 773,
+          "impression_count": 225817,
+          "like_count": 6179,
+          "quote_count": 279,
+          "reply_count": 45,
+          "retweet_count": 1466
+        },
+        "reply_settings": "everyone",
+        "text": "仓鼠偷吃的样子很滑稽 https://t.co/hbDIhb5DZq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2123105728613503273",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7482,
+          "following_count": 177,
+          "like_count": 9524,
+          "listed_count": 25,
+          "media_count": 604,
+          "tweet_count": 3752
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-17T08:55:00.000Z",
+        "description": "Share funny moments of animals🐱🐕🐻🐏🐵🦊🐰🐼🐟🐦",
+        "id": "1880176913555288064",
+        "is_identity_verified": false,
+        "location": "新加坡",
+        "most_recent_tweet_id": "2123085986020376683",
+        "name": "Mad Animals",
+        "pinned_tweet_id": "2122903120602943494",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1880176913555288064/1785377514",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2082294424374263808/Sx_rUKzX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9298,
+          "following_count": 7591,
+          "like_count": 27209,
+          "listed_count": 4,
+          "media_count": 1039,
+          "tweet_count": 21736
+        },
+        "url": "",
+        "username": "sixu495472",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

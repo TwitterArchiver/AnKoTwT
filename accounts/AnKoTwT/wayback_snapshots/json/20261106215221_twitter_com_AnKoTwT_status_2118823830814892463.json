@@ -1,0 +1,376 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2118647164587184128"
+      ],
+      "media_source_tweet_id": [
+        "2118647170853384206"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2118823830814892463",
+    "created_at": "2026-11-06T21:52:21.000Z",
+    "display_text_range": [
+      0,
+      60
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-06T22:52:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118823830814892463"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 32,
+          "start": 23,
+          "tag": "りりむとおえかき"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 17,
+          "id": "2045378410483265536",
+          "start": 3,
+          "username": "Sansansaboten"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/aC41QivtXE",
+          "end": 60,
+          "expanded_url": "https://x.com/Sansansaboten/status/2118647170853384206/photo/1",
+          "media_key": "3_2118647164587184128",
+          "start": 37,
+          "url": "https://t.co/aC41QivtXE"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118823830814892463",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "3_2118647164587184128"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 19
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118647170853384206",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sansansaboten: 𓆩♱𓆪 #りりむとおえかき 𓆩♱𓆪 https://t.co/aC41QivtXE"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2118647164587184128",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWbyXwGbkAA4Rbc.jpg",
+        "width": 766
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118647164587184128"
+          ],
+          "media_source_tweet_id": [
+            "2118647170853384206"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118823830814892463",
+        "created_at": "2026-11-06T21:52:21.000Z",
+        "display_text_range": [
+          0,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T22:52:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118823830814892463"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 32,
+              "start": 23,
+              "tag": "りりむとおえかき"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 17,
+              "id": "2045378410483265536",
+              "start": 3,
+              "username": "Sansansaboten"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aC41QivtXE",
+              "end": 60,
+              "expanded_url": "https://x.com/Sansansaboten/status/2118647170853384206/photo/1",
+              "media_key": "3_2118647164587184128",
+              "start": 37,
+              "url": "https://t.co/aC41QivtXE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118823830814892463",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2118647164587184128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118647170853384206",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sansansaboten: 𓆩♱𓆪 #りりむとおえかき 𓆩♱𓆪 https://t.co/aC41QivtXE"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118647164587184128"
+          ]
+        },
+        "author_id": "2045378410483265536",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2118647170853384206",
+        "created_at": "2026-11-06T10:10:22.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T11:10:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118647170853384206"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 13,
+              "start": 4,
+              "tag": "りりむとおえかき"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/aC41QivtXE",
+              "end": 41,
+              "expanded_url": "https://x.com/Sansansaboten/status/2118647170853384206/photo/1",
+              "media_key": "3_2118647164587184128",
+              "start": 18,
+              "url": "https://t.co/aC41QivtXE"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118647170853384206",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "3_2118647164587184128"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1908,
+          "like_count": 169,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 19
+        },
+        "reply_settings": "everyone",
+        "text": "𓆩♱𓆪 #りりむとおえかき 𓆩♱𓆪 https://t.co/aC41QivtXE"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520  购图定制陪玩私（纯绿）",
+        "most_recent_tweet_id": "2118823830814892463",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7440,
+          "following_count": 177,
+          "like_count": 9330,
+          "listed_count": 22,
+          "media_count": 591,
+          "tweet_count": 3696
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-18T05:50:16.000Z",
+        "description": "絵を投稿します！🌈🕒好き！🥂✨/🧷/×∇× 色々描く\n★背景は、自分で撮った写真やPinterestというアプリの画像を加工・加筆して使っていることがあります★\npixiv https://t.co/YuLN4cp5E3",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/114870923",
+                "end": 110,
+                "expanded_url": "https://www.pixiv.net/users/114870923",
+                "start": 87,
+                "url": "https://t.co/YuLN4cp5E3"
+              }
+            ]
+          }
+        },
+        "id": "2045378410483265536",
+        "is_identity_verified": false,
+        "location": "AI学習・ご本人様以外の無断使用禁止",
+        "most_recent_tweet_id": "2118658565468749861",
+        "name": "サンサンサボテン",
+        "pinned_tweet_id": "2092102718106321318",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045378410483265536/1778374643",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092880091969880064/50RPnbKu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 639,
+          "following_count": 326,
+          "like_count": 1159,
+          "listed_count": 3,
+          "media_count": 117,
+          "tweet_count": 539
+        },
+        "url": "",
+        "username": "Sansansaboten",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2117370244616634612",
+    "created_at": "2026-11-02T21:36:19.000Z",
+    "display_text_range": [
+      0,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T22:36:19.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117370244616634612"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/kokubunkkb/sta…",
+          "end": 45,
+          "expanded_url": "https://twitter.com/kokubunkkb/status/2117221163118239883",
+          "start": 22,
+          "url": "https://t.co/C6Xbpz7KYX"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117370244616634612",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117221163118239883",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "去年想出的角色，到今年都要结束了还没出过。 https://t.co/C6Xbpz7KYX"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1824,
+        "media_key": "3_2117221150229229568",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWHhaypbcAAlTyn.jpg",
+        "width": 1248
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2117370244616634612",
+        "created_at": "2026-11-02T21:36:19.000Z",
+        "display_text_range": [
+          0,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T22:36:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117370244616634612"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/kokubunkkb/sta…",
+              "end": 45,
+              "expanded_url": "https://twitter.com/kokubunkkb/status/2117221163118239883",
+              "start": 22,
+              "url": "https://t.co/C6Xbpz7KYX"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117370244616634612",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117221163118239883",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "去年想出的角色，到今年都要结束了还没出过。 https://t.co/C6Xbpz7KYX"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117221150229229568"
+          ]
+        },
+        "author_id": "1957217855214338048",
+        "conversation_id": "2117221163118239883",
+        "created_at": "2026-11-02T11:43:56.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T12:43:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117221163118239883"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/yIcbdj67uC",
+              "end": 23,
+              "expanded_url": "https://x.com/kokubunkkb/status/2117221163118239883/photo/1",
+              "media_key": "3_2117221150229229568",
+              "start": 0,
+              "url": "https://t.co/yIcbdj67uC"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117221163118239883",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2117221150229229568"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 23,
+          "impression_count": 2377,
+          "like_count": 206,
+          "quote_count": 1,
+          "reply_count": 2,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/yIcbdj67uC"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2117370244616634612",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7324,
+          "following_count": 174,
+          "like_count": 9222,
+          "listed_count": 22,
+          "media_count": 581,
+          "tweet_count": 3661
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-08-17T23:08:10.000Z",
+        "description": "YCIT_VINOS/VisualNovel/Comfyui/Novelai/\n主要使用账号，会发一些生活日常。\n在学comfyui，会上传自己的ai绘画记录",
+        "id": "1957217855214338048",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2117357470423335241",
+        "name": "kokubun",
+        "pinned_tweet_id": "2095110955655168285",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1957217855214338048/1755472571",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102114234276737024/0wHffsbm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2720,
+          "following_count": 324,
+          "like_count": 2034,
+          "listed_count": 9,
+          "media_count": 502,
+          "tweet_count": 871
+        },
+        "url": "",
+        "username": "kokubunkkb",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

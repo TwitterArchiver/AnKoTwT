@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124887816710844416"
+      ],
+      "media_source_tweet_id": [
+        "2124887824793231563"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2125206406496481505",
+    "created_at": "2026-11-24T12:34:26.000Z",
+    "display_text_range": [
+      0,
+      47
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T13:34:26.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125206406496481505"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1843718242621370371",
+          "start": 3,
+          "username": "hiruhikaria"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/nPGe1iHBwm",
+          "end": 47,
+          "expanded_url": "https://x.com/hiruhikaria/status/2124887824793231563/photo/1",
+          "media_key": "3_2124887816710844416",
+          "start": 24,
+          "url": "https://t.co/nPGe1iHBwm"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125206406496481505",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2124887816710844416"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 3,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124887824793231563",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @hiruhikaria: 看得我好心酸 https://t.co/nPGe1iHBwm"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1315,
+        "media_key": "3_2124887816710844416",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX0eNg6a8AA9Gf3.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124887816710844416"
+          ],
+          "media_source_tweet_id": [
+            "2124887824793231563"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2125206406496481505",
+        "created_at": "2026-11-24T12:34:26.000Z",
+        "display_text_range": [
+          0,
+          47
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T13:34:26.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125206406496481505"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1843718242621370371",
+              "start": 3,
+              "username": "hiruhikaria"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/nPGe1iHBwm",
+              "end": 47,
+              "expanded_url": "https://x.com/hiruhikaria/status/2124887824793231563/photo/1",
+              "media_key": "3_2124887816710844416",
+              "start": 24,
+              "url": "https://t.co/nPGe1iHBwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125206406496481505",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124887816710844416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124887824793231563",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @hiruhikaria: 看得我好心酸 https://t.co/nPGe1iHBwm"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124887816710844416"
+          ]
+        },
+        "author_id": "1843718242621370371",
+        "conversation_id": "2124887824793231563",
+        "created_at": "2026-11-23T15:28:30.000Z",
+        "display_text_range": [
+          0,
+          6
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T16:28:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124887824793231563"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/nPGe1iHBwm",
+              "end": 30,
+              "expanded_url": "https://x.com/hiruhikaria/status/2124887824793231563/photo/1",
+              "media_key": "3_2124887816710844416",
+              "start": 7,
+              "url": "https://t.co/nPGe1iHBwm"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124887824793231563",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2124887816710844416"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 448,
+          "like_count": 13,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "看得我好心酸 https://t.co/nPGe1iHBwm"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 购图在→微店:黑猫の甜品店 🐾 社恐游戏宅 🐾喜欢被喜欢 窝只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2125206406496481505",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7555,
+          "following_count": 184,
+          "like_count": 9657,
+          "listed_count": 25,
+          "media_count": 600,
+          "tweet_count": 3776
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-08T18:21:07.000Z",
+        "description": "感谢您在茫茫人海中看见我(*´꒳`*)\n我是光，id叫ヒカリ、ア！（hikari，\n啊！）是想让人有一种惊叹的感觉ww\n我07/身心女/偶尔od/戒割快两年啦！\n我有对象呀カレシいますUwU\n谢谢你们的喜欢，我爱你们耶👾成分相同秒互fo（除非推特没给我提醒）\n中文🆗日本語下手🥲English very poor",
+        "id": "1843718242621370371",
+        "is_identity_verified": false,
+        "location": "天国",
+        "most_recent_tweet_id": "2125179127024189801",
+        "name": "HikariA",
+        "pinned_tweet_id": "2091474006528360668",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1843718242621370371/1795169733",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123715330241675264/ZJGAjynf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 424,
+          "following_count": 148,
+          "like_count": 4821,
+          "listed_count": 4,
+          "media_count": 244,
+          "tweet_count": 1271
+        },
+        "url": "",
+        "username": "hiruhikaria",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

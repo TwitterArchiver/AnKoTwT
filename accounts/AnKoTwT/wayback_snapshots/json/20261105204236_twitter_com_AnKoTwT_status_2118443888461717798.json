@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2118443888461717798",
+    "created_at": "2026-11-05T20:42:36.000Z",
+    "display_text_range": [
+      0,
+      5
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T21:42:36.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118443888461717798"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/lord__anne/sta…",
+          "end": 29,
+          "expanded_url": "https://twitter.com/lord__anne/status/2118352853492433053",
+          "start": 6,
+          "url": "https://t.co/YoGePVmo7v"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118443888461717798",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118352853492433053",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "小水母好萌 https://t.co/YoGePVmo7v"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1515,
+        "media_key": "3_2118352846408265729",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWXmsLcaMAEVpBj.jpg",
+        "width": 1222
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2118443888461717798",
+        "created_at": "2026-11-05T20:42:36.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T21:42:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118443888461717798"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/lord__anne/sta…",
+              "end": 29,
+              "expanded_url": "https://twitter.com/lord__anne/status/2118352853492433053",
+              "start": 6,
+              "url": "https://t.co/YoGePVmo7v"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118443888461717798",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118352853492433053",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "小水母好萌 https://t.co/YoGePVmo7v"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2118352846408265729"
+          ]
+        },
+        "author_id": "2106794936771420160",
+        "conversation_id": "2118352853492433053",
+        "created_at": "2026-11-05T14:40:52.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:40:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118352853492433053"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ot5GiLOR5C",
+              "end": 34,
+              "expanded_url": "https://x.com/Lord__Anne/status/2118352853492433053/photo/1",
+              "media_key": "3_2118352846408265729",
+              "start": 11,
+              "url": "https://t.co/Ot5GiLOR5C"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118352853492433053",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2118352846408265729"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 78,
+          "impression_count": 4792,
+          "like_count": 695,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "reply_settings": "mentionedUsers",
+        "text": "Commission https://t.co/Ot5GiLOR5C"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2118443888461717798",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7439,
+          "following_count": 175,
+          "like_count": 9290,
+          "listed_count": 22,
+          "media_count": 590,
+          "tweet_count": 3689
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-04T17:14:51.000Z",
+        "description": "依頼OCのみ",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Lord__Anne",
+                "end": 23,
+                "expanded_url": "https://lit.link/Lord__Anne",
+                "start": 0,
+                "url": "https://t.co/xTY7SgfewG"
+              }
+            ]
+          }
+        },
+        "id": "2106794936771420160",
+        "is_identity_verified": false,
+        "location": "この周回軌道上にあなたがいなくても",
+        "most_recent_tweet_id": "2118352853492433053",
+        "name": "杏卿",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2106794936771420160/1793279751",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115794745373155328/OczxQFbe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 324,
+          "following_count": 10,
+          "like_count": 26,
+          "listed_count": 8,
+          "media_count": 8,
+          "tweet_count": 9
+        },
+        "url": "https://t.co/xTY7SgfewG",
+        "username": "Lord__Anne",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

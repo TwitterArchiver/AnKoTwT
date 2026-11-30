@@ -1,0 +1,300 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2118390727520711043",
+    "created_at": "2026-11-05T17:11:21.000Z",
+    "display_text_range": [
+      0,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T18:11:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2118390727520711043"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/yomix1337/stat…",
+          "end": 52,
+          "expanded_url": "https://twitter.com/yomix1337/status/2118304859808219645",
+          "start": 29,
+          "url": "https://t.co/81SNSNIFFo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118390727520711043",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118304859808219645",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "和我半夜在冰箱kuku吃蛋糕有异曲同工之处🌚，，，，，， https://t.co/81SNSNIFFo"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 30048,
+        "height": 1280,
+        "media_key": "13_2118304800815349760",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118304800815349760/img/-PH9XbhxAb1EykQE.jpg",
+        "public_metrics": {
+          "view_count": 16338
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118304800815349760/vid/avc1/320x568/PUqHsFMe4PMLwB-h.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118304800815349760/vid/avc1/480x852/uBLZu578oC5fvXgz.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118304800815349760/vid/avc1/720x1280/z3nyj5r3Dmz70jmk.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118304800815349760/pl/-hTknds1kNs2xXP6.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2118390727520711043",
+        "created_at": "2026-11-05T17:11:21.000Z",
+        "display_text_range": [
+          0,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T18:11:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118390727520711043"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/yomix1337/stat…",
+              "end": 52,
+              "expanded_url": "https://twitter.com/yomix1337/status/2118304859808219645",
+              "start": 29,
+              "url": "https://t.co/81SNSNIFFo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118390727520711043",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118304859808219645",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "和我半夜在冰箱kuku吃蛋糕有异曲同工之处🌚，，，，，， https://t.co/81SNSNIFFo"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118304800815349760"
+          ]
+        },
+        "author_id": "1873040429802995712",
+        "conversation_id": "2118304859808219645",
+        "created_at": "2026-11-05T11:30:09.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T12:30:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118304859808219645"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Rj7Qm8uInP",
+              "end": 23,
+              "expanded_url": "https://x.com/Yomix1337/status/2118304859808219645/video/1",
+              "media_key": "13_2118304800815349760",
+              "start": 0,
+              "url": "https://t.co/Rj7Qm8uInP"
+            },
+            {
+              "display_url": "x.com/ssami0617/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/ssami0617/status/2118036789953008111",
+              "start": 24,
+              "url": "https://t.co/IW7rMFI8ik"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118304859808219645",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "13_2118304800815349760"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 107,
+          "impression_count": 32776,
+          "like_count": 414,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118036789953008111",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "https://t.co/Rj7Qm8uInP https://t.co/IW7rMFI8ik"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2118390727520711043",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7438,
+          "following_count": 174,
+          "like_count": 9277,
+          "listed_count": 22,
+          "media_count": 587,
+          "tweet_count": 3677
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-28T16:17:01.000Z",
+        "description": "certified Anime Lover qwqda member",
+        "id": "1873040429802995712",
+        "is_identity_verified": false,
+        "location": "Akiha-ku, Niigata",
+        "most_recent_tweet_id": "2118369668620591506",
+        "name": "Gene edited Yostuba",
+        "pinned_tweet_id": "1873066456499536048",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1873040429802995712/1736849625",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2016129049530339328/gix3kKvZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1498,
+          "following_count": 671,
+          "like_count": 28965,
+          "listed_count": 5,
+          "media_count": 4951,
+          "tweet_count": 9504
+        },
+        "url": "",
+        "username": "Yomix1337",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122761052010201088"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "conversation_id": "2122761062298812921",
+    "created_at": "2026-11-17T18:37:30.000Z",
+    "display_text_range": [
+      0,
+      65
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T19:37:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122761062298812921"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/ebVbCqNJJt",
+          "end": 89,
+          "expanded_url": "https://x.com/AnKoTwT/status/2122761062298812921/photo/1",
+          "media_key": "3_2122761052010201088",
+          "start": 66,
+          "url": "https://t.co/ebVbCqNJJt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122761062298812921",
+    "lang": "ja",
+    "media_metadata": [
+      {
+        "media_key": "3_2122761052010201088"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "喵喵，郁郁喜欢可爱的一切ヾ(Ő∀Ő)ﾉ\n我希望每天都暖暖的淡淡的就很好。\n这是我一直以来努力的目标。\n希望自己幸福 身边的人也幸福 https://t.co/ebVbCqNJJt"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2122761052010201088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXWP7hAaQAAWfou.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122761052010201088"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "conversation_id": "2122761062298812921",
+        "created_at": "2026-11-17T18:37:30.000Z",
+        "display_text_range": [
+          0,
+          65
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T19:37:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122761062298812921"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ebVbCqNJJt",
+              "end": 89,
+              "expanded_url": "https://x.com/AnKoTwT/status/2122761062298812921/photo/1",
+              "media_key": "3_2122761052010201088",
+              "start": 66,
+              "url": "https://t.co/ebVbCqNJJt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122761062298812921",
+        "lang": "ja",
+        "media_metadata": [
+          {
+            "media_key": "3_2122761052010201088"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "喵喵，郁郁喜欢可爱的一切ヾ(Ő∀Ő)ﾉ\n我希望每天都暖暖的淡淡的就很好。\n这是我一直以来努力的目标。\n希望自己幸福 身边的人也幸福 https://t.co/ebVbCqNJJt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520",
+        "most_recent_tweet_id": "2122761062298812921",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7485,
+          "following_count": 177,
+          "like_count": 9482,
+          "listed_count": 25,
+          "media_count": 602,
+          "tweet_count": 3746
+        },
+        "url": "https://t.co/aI0OTcm1s8",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

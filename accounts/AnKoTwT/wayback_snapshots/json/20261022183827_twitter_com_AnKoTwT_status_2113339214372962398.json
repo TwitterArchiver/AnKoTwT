@@ -1,0 +1,390 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2113302650641133569"
+      ],
+      "media_source_tweet_id": [
+        "2113302677442691110"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2113339214372962398",
+    "created_at": "2026-10-22T18:38:27.000Z",
+    "display_text_range": [
+      0,
+      61
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-22T19:38:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2113339214372962398"
+    ],
+    "entities": {
+      "hashtags": [
+        {
+          "end": 37,
+          "start": 19,
+          "tag": "ArknightsEndfield"
+        }
+      ],
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1593947570061344768",
+          "start": 3,
+          "username": "ricechan"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/81ioM5585D",
+          "end": 61,
+          "expanded_url": "https://x.com/ricechan/status/2113302677442691110/photo/1",
+          "media_key": "3_2113302650641133569",
+          "start": 38,
+          "url": "https://t.co/81ioM5585D"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2113339214372962398",
+    "lang": "en",
+    "media_metadata": [
+      {
+        "media_key": "3_2113302650641133569"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 46
+    },
+    "referenced_tweets": [
+      {
+        "id": "2113302677442691110",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ricechan: KISS #ArknightsEndfield https://t.co/81ioM5585D"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1328,
+        "media_key": "3_2113302650641133569",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HVP1kGJbMAEEhdu.jpg",
+        "width": 1479
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113302650641133569"
+          ],
+          "media_source_tweet_id": [
+            "2113302677442691110"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113339214372962398",
+        "created_at": "2026-10-22T18:38:27.000Z",
+        "display_text_range": [
+          0,
+          61
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T19:38:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2113339214372962398"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 37,
+              "start": 19,
+              "tag": "ArknightsEndfield"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1593947570061344768",
+              "start": 3,
+              "username": "ricechan"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/81ioM5585D",
+              "end": 61,
+              "expanded_url": "https://x.com/ricechan/status/2113302677442691110/photo/1",
+              "media_key": "3_2113302650641133569",
+              "start": 38,
+              "url": "https://t.co/81ioM5585D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113339214372962398",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113302650641133569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 46
+        },
+        "referenced_tweets": [
+          {
+            "id": "2113302677442691110",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ricechan: KISS #ArknightsEndfield https://t.co/81ioM5585D"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2113302650641133569"
+          ]
+        },
+        "author_id": "1593947570061344768",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2113302677442691110",
+        "created_at": "2026-10-22T16:13:16.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-22T17:13:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2113302677442691110"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 23,
+              "start": 5,
+              "tag": "ArknightsEndfield"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/81ioM5585D",
+              "end": 47,
+              "expanded_url": "https://x.com/ricechan/status/2113302677442691110/photo/1",
+              "media_key": "3_2113302650641133569",
+              "start": 24,
+              "url": "https://t.co/81ioM5585D"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2113302677442691110",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2113302650641133569"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 111,
+          "impression_count": 6250,
+          "like_count": 1072,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 46
+        },
+        "reply_settings": "everyone",
+        "text": "KISS #ArknightsEndfield https://t.co/81ioM5585D"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwUpC 匿名提问箱: https://t.co/aI0OTcm1s8 奇迹的魔女 150/67 全职宅家喵 仅存在互联网",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwUpC"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcm1s8"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2113339214372962398",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6865,
+          "following_count": 171,
+          "like_count": 8911,
+          "listed_count": 20,
+          "media_count": 567,
+          "tweet_count": 3601
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-11-19T12:41:36.000Z",
+        "description": "Alchemist (male) VTuber that likes to make bad memes \nママ: ＠zo3mie Email: ricechanbiz@gmail.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 65,
+                "start": 58,
+                "username": "zo3mie"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@ricechan?sub_…",
+                "end": 23,
+                "expanded_url": "https://www.youtube.com/@ricechan?sub_confirmation=1",
+                "start": 0,
+                "url": "https://t.co/1OgHQsfGZG"
+              }
+            ]
+          }
+        },
+        "id": "1593947570061344768",
+        "is_identity_verified": true,
+        "location": "🍚",
+        "most_recent_tweet_id": "2113304068202651821",
+        "name": "Rice Chan",
+        "pinned_tweet_id": "1983196955338776634",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1593947570061344768/1674124481",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954481120344707072/u0mNrc_x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7181,
+          "following_count": 114,
+          "like_count": 31722,
+          "listed_count": 20,
+          "media_count": 920,
+          "tweet_count": 2027
+        },
+        "url": "https://t.co/1OgHQsfGZG",
+        "username": "ricechan",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

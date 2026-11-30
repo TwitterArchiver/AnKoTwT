@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934978221470277632",
+    "conversation_id": "2122543136698433953",
+    "created_at": "2026-11-17T04:11:33.000Z",
+    "display_text_range": [
+      0,
+      7
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T05:11:33.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122543136698433953"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/g4v1c/status/2…",
+          "end": 31,
+          "expanded_url": "https://twitter.com/g4v1c/status/2122403848392188133",
+          "start": 8,
+          "url": "https://t.co/anfX5fGBh3"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122543136698433953",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122403848392188133",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "mentionedUsers",
+    "text": "喜欢左边黑猫。 https://t.co/anfX5fGBh3"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3600,
+        "media_key": "3_2122403842511732736",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXRLDL7WAAAsxsD.jpg",
+        "width": 2535
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934978221470277632",
+        "conversation_id": "2122543136698433953",
+        "created_at": "2026-11-17T04:11:33.000Z",
+        "display_text_range": [
+          0,
+          7
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:11:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122543136698433953"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/g4v1c/status/2…",
+              "end": 31,
+              "expanded_url": "https://twitter.com/g4v1c/status/2122403848392188133",
+              "start": 8,
+              "url": "https://t.co/anfX5fGBh3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122543136698433953",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122403848392188133",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "mentionedUsers",
+        "text": "喜欢左边黑猫。 https://t.co/anfX5fGBh3"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122403842511732736"
+          ]
+        },
+        "author_id": "2061542474384822272",
+        "conversation_id": "2122403848392188133",
+        "created_at": "2026-11-16T18:58:04.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:58:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122403848392188133"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IsoB7CKG5w",
+              "end": 23,
+              "expanded_url": "https://x.com/G4V1C/status/2122403848392188133/photo/1",
+              "media_key": "3_2122403842511732736",
+              "start": 0,
+              "url": "https://t.co/IsoB7CKG5w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122403848392188133",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2122403842511732736"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 3983,
+          "like_count": 762,
+          "quote_count": 2,
+          "reply_count": 0,
+          "retweet_count": 54
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/IsoB7CKG5w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 🐾150/32kg 喜欢被喜欢 我只想被宠爱喵^ω^",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 23,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 0,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "扩列q188/v520 除口令不回",
+        "most_recent_tweet_id": "2122543136698433953",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7486,
+          "following_count": 176,
+          "like_count": 9470,
+          "listed_count": 25,
+          "media_count": 599,
+          "tweet_count": 3741
+        },
+        "url": "https://t.co/aI0OTcltCA",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-06-01T20:20:03.000Z",
+        "description": "Un random que le gusta Kuroneko y publica lo que sea.\n@ClubAmerica",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 66,
+                "start": 54,
+                "username": "ClubAmerica"
+              }
+            ]
+          }
+        },
+        "id": "2061542474384822272",
+        "is_identity_verified": false,
+        "location": "México City",
+        "most_recent_tweet_id": "2122476698478239746",
+        "name": "Ruri",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2061542474384822272/1780345789",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112375870673330176/7YZ8u5lQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 241,
+          "following_count": 46,
+          "like_count": 248,
+          "listed_count": 1,
+          "media_count": 79,
+          "tweet_count": 452
+        },
+        "url": "",
+        "username": "G4V1C",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

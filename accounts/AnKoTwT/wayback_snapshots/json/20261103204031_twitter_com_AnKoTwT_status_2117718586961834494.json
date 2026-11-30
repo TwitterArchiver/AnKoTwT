@@ -1,0 +1,311 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2117718573384945664",
+        "3_2117718573376540673",
+        "3_2117718573393362945",
+        "3_2117718573636521984"
+      ]
+    },
+    "author_id": "1934978221470277632",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2117718586961834494",
+    "created_at": "2026-11-03T20:40:31.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T21:40:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2117718586961834494"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/JlcERuh1dV",
+          "end": 50,
+          "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+          "media_key": "3_2117718573384945664",
+          "start": 27,
+          "url": "https://t.co/JlcERuh1dV"
+        },
+        {
+          "display_url": "pic.x.com/JlcERuh1dV",
+          "end": 50,
+          "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+          "media_key": "3_2117718573376540673",
+          "start": 27,
+          "url": "https://t.co/JlcERuh1dV"
+        },
+        {
+          "display_url": "pic.x.com/JlcERuh1dV",
+          "end": 50,
+          "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+          "media_key": "3_2117718573393362945",
+          "start": 27,
+          "url": "https://t.co/JlcERuh1dV"
+        },
+        {
+          "display_url": "pic.x.com/JlcERuh1dV",
+          "end": 50,
+          "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+          "media_key": "3_2117718573636521984",
+          "start": 27,
+          "url": "https://t.co/JlcERuh1dV"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117718586961834494",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2117718573384945664"
+      },
+      {
+        "media_key": "3_2117718573376540673"
+      },
+      {
+        "media_key": "3_2117718573393362945"
+      },
+      {
+        "media_key": "3_2117718573636521984"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "其他人：斩马刀，破军，乱莺剑 我：木剑，就很……（） https://t.co/JlcERuh1dV"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1152,
+        "media_key": "3_2117718573384945664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOl0oTbUAAijPS.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2117718573376540673",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOl0oRbEAEZ81S.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2117718573393362945",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOl0oVbwAER_2_.jpg",
+        "width": 2048
+      },
+      {
+        "height": 1152,
+        "media_key": "3_2117718573636521984",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWOl0pPaEAAZ8t3.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117718573384945664",
+            "3_2117718573376540673",
+            "3_2117718573393362945",
+            "3_2117718573636521984"
+          ]
+        },
+        "author_id": "1934978221470277632",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2117718586961834494",
+        "created_at": "2026-11-03T20:40:31.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T21:40:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117718586961834494"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JlcERuh1dV",
+              "end": 50,
+              "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+              "media_key": "3_2117718573384945664",
+              "start": 27,
+              "url": "https://t.co/JlcERuh1dV"
+            },
+            {
+              "display_url": "pic.x.com/JlcERuh1dV",
+              "end": 50,
+              "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+              "media_key": "3_2117718573376540673",
+              "start": 27,
+              "url": "https://t.co/JlcERuh1dV"
+            },
+            {
+              "display_url": "pic.x.com/JlcERuh1dV",
+              "end": 50,
+              "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+              "media_key": "3_2117718573393362945",
+              "start": 27,
+              "url": "https://t.co/JlcERuh1dV"
+            },
+            {
+              "display_url": "pic.x.com/JlcERuh1dV",
+              "end": 50,
+              "expanded_url": "https://x.com/AnKoTwT/status/2117718586961834494/photo/1",
+              "media_key": "3_2117718573636521984",
+              "start": 27,
+              "url": "https://t.co/JlcERuh1dV"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117718586961834494",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117718573384945664"
+          },
+          {
+            "media_key": "3_2117718573376540673"
+          },
+          {
+            "media_key": "3_2117718573393362945"
+          },
+          {
+            "media_key": "3_2117718573636521984"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "其他人：斩马刀，破军，乱莺剑 我：木剑，就很……（） https://t.co/JlcERuh1dV"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T14:16:13.000Z",
+        "description": "✞ 造物主@xx10Neko ✞ 🐈‍⬛ 微店:黑猫の甜品店 Fanbox :https://t.co/7pXe2XwmA4 匿名提问箱: https://t.co/aI0OTcltCA 奇迹的魔女 150/67 全职宅家喵 求投喂求支持求溺爱♡",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 14,
+                "start": 5,
+                "username": "xx10Neko"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "uwuneko.fanbox.cc",
+                "end": 62,
+                "expanded_url": "http://uwuneko.fanbox.cc",
+                "start": 39,
+                "url": "https://t.co/7pXe2XwmA4"
+              },
+              {
+                "display_url": "ngl.link/ankoku1",
+                "end": 93,
+                "expanded_url": "https://ngl.link/ankoku1",
+                "start": 70,
+                "url": "https://t.co/aI0OTcltCA"
+              }
+            ]
+          }
+        },
+        "id": "1934978221470277632",
+        "is_identity_verified": false,
+        "location": "🚪q188/v520  购图定制陪玩私",
+        "most_recent_tweet_id": "2117718586961834494",
+        "name": "お姫様",
+        "pinned_tweet_id": "2097909043880992869",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934978221470277632/1757715445",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987937391345364995/nE64tg6k_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7382,
+          "following_count": 173,
+          "like_count": 9231,
+          "listed_count": 22,
+          "media_count": 584,
+          "tweet_count": 3672
+        },
+        "url": "",
+        "username": "AnKoTwT",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
